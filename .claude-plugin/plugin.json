@@ -1,6 +1,6 @@
 {
   "name": "kombify",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Connect your agent to kombify Cloud: manage your homelab servers remotely, reach your Cloud account, Paperwork and agent inbox through the kombify Gateway, and use kombify knowledge and StackKits.",
   "author": {
     "name": "Kombiverse Labs",
